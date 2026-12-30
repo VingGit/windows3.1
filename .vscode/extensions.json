@@ -1,0 +1,16 @@
+{
+  "recommendations": [
+    "ms-vscode.cpptools",
+    "attempto-security.masm-syntax-highlighter-x64",
+    "willasm.rc-script",
+    "carlwr.better-makefile",
+    "mxschmitt.postscript",
+    "beaglefoot.awk-ide-vscode",
+    "cweijan.vscode-office",
+    "winse.ttf-explorer",
+    "docviewkit.docviewkit-omni",
+    "CUBIQL.vscode-midi-viewer",
+    "qwtel.sqlite-viewer",
+    "ms-vscode.hexeditor"
+  ]
+}

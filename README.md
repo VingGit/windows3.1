@@ -6,6 +6,58 @@ Building the 1992 Windows 3.1 source tree inside a single-threaded emulator like
 
 ---
 
+## Build from this checkout
+
+From the repository root, run the build with Python 3.12 or later.
+
+```powershell
+python .\build_win31.py
+```
+
+The script extracts `WIN31` and `SONIC` from `Win31.bin` into `build/d`, runs the two build stages, builds the sound driver, and assembles Windows under `build/run/WINDOWS`. It writes compiler logs to `build/d/WIN31/logs` and the target results and assembly inventory to `build/build_report.json`. Git ignores `build/`.
+
+On Windows, the script downloads and verifies a pinned portable DOSBox-X release in `build/`. Pass `--dosbox 'C:\path\to\dosbox-x.exe'` to use an existing full DOSBox-X installation with built-in DOS. On Linux, the script also accepts `dosbox-x` on `PATH`. If `Win31.bin` contains a Git LFS pointer, run `git lfs pull` first.
+
+```powershell
+python .\build_win31.py --stage-only
+python .\build_win31.py --boot standard
+python .\build_win31.py --boot enhanced
+```
+
+`--stage-only` extracts the source for browsing. The boot commands use an existing build. Use `--workers 1-8` to change the build concurrency. To force a fresh compile, move `build/d` aside before rerunning the build.
+
+## Browse the source in VS Code
+
+Run `--stage-only` and open the repository root in VS Code. Workspace search includes the extracted source in `build/d` and the CD's additional DOS, WinHelp, and catalog files in `build/d/_CD`. Open the Extensions view and run **Extensions: Show Recommended Extensions** to install the extensions listed in [`.vscode/extensions.json`](.vscode/extensions.json). The [workspace settings](.vscode/settings.json) associate legacy file types with their editors and syntax grammars.
+
+To install the same list from PowerShell, run this from the repository root.
+
+```powershell
+(Get-Content .vscode/extensions.json -Raw | ConvertFrom-Json).recommendations |
+  ForEach-Object { code --install-extension $_ }
+```
+
+The recursive inventory of the CD found 15,071 files, 9,137 distinct filenames, and 174 extensions plus extensionless files. The largest text groups were MASM `.asm` and `.inc`, C `.c` and `.h`, resource scripts, and NMAKE files. Printer fonts, icon and cursor files, and DOS or Windows binaries account for much of the remaining material.
+
+| Files | VS Code Marketplace extension |
+| --- | --- |
+| C sources and headers | [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) |
+| MASM `.asm`, `.inc`, `.blt`, `.equ` | [MASM Syntax Highlighter](https://marketplace.visualstudio.com/items?itemName=attempto-security.masm-syntax-highlighter-x64) |
+| Resource `.rc`, `.rcv`, `.dlg` | [RC Script Language](https://marketplace.visualstudio.com/items?itemName=willasm.rc-script) |
+| NMAKE `MAKEFILE`, `.mak`, `.mk` | [Better Makefile](https://marketplace.visualstudio.com/items?itemName=carlwr.better-makefile) |
+| Printer PostScript `.ps` | [PostScript Language](https://marketplace.visualstudio.com/items?itemName=mxschmitt.postscript) |
+| Build utilities in `.awk` | [AWK IDE](https://marketplace.visualstudio.com/items?itemName=beaglefoot.awk-ide-vscode) |
+| Windows icons and cursors `.ico`, `.cur`, and Excel `.xls` | [Office Viewer](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-office) |
+| TrueType fonts `.ttf` | [TTF Explorer](https://marketplace.visualstudio.com/items?itemName=winse.ttf-explorer) |
+| Documentation `.rtf` and compatible Word `.doc` | [DocViewKit Omni](https://marketplace.visualstudio.com/items?itemName=docviewkit.docviewkit-omni) |
+| Standard MIDI `.mid`, `.midi` | [MIDI Viewer](https://marketplace.visualstudio.com/items?itemName=CUBIQL.vscode-midi-viewer) |
+| Repository metadata `.sqlite` | [SQLite Viewer](https://marketplace.visualstudio.com/items?itemName=qwtel.sqlite-viewer) |
+| Raw CD data, DOS and Win16 executables, objects, resources, bitmap fonts, and other binary formats | [Microsoft Hex Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor) |
+
+VS Code's built-in editors handle `.bmp`, `.ini`, `.bat`, `.cmd`, `.xml`, and ordinary text. `.def` and `.lnk` in the archived source are linker inputs, and `.ppd` and `.afm` are text printer data. Use **Reopen with Encoding** if a legacy text file opens with garbled characters. Use **Reopen Editor With → Hex Editor** for an opaque binary. Hex Editor exposes the bytes of formats such as `.hlp`, `.wri`, `.dib`, `.fon`, and `.pfm`. Rendering older Word and Excel formats depends on the viewer's support for the specific file version.
+
+---
+
 ## Why This Is ~60× Faster Than 86Box
 
 | Bottleneck in 86Box | Fix in This Guide | Impact |
