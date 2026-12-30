@@ -1,0 +1,286 @@
+﻿CD area	File kind	Staged file	Line	Match	Original line (whitespace normalized)
+DOS	Source or build input	build/d/_CD/dos/dev/emm386/lhvxd/COPYINST.ASM	92	paranoid	mov ax, ds ; Just to be paranoid...
+DOS	Source or build input	build/d/_CD/dos/dev/emm386/UMBSEG.ASM	1042	paranoid	mov ax, ds ; Just to be paranoid...
+DOS	Source or build input	build/d/_CD/dos/dev/himem/HIMEM2.ASM	1425	Stupid	shl dx,1 ; Stupid multiply DX by 10
+DOS	Source or build input	build/d/_CD/dos/dev/himem/HIMEM2.ASM	1931	sacrifice	dec ax ; sacrifice the partial k
+DOS	Source or build input	build/d/_CD/dos/dev/himem/HIMEM4A.ASM	900	believe it or not	;* INTERNALLY REENTRANT (believe it or not) *
+DOS	Source or build input	build/d/_CD/dos/dev/ramdrive/RAMDRIVE.ASM	151	kludge	; 286 loadall kludge
+DOS	Source or build input	build/d/_CD/dos/dev/ramdrive/RAMDRIVE.ASM	3235	kludge	; see the kludge in step 2 and step 4 to handle this
+DOS	Source or build input	build/d/_CD/dos/dev/ramdrive/RAMDRIVE.ASM	3353	kludge	; end of kludge in step 2
+SONIC	Source or build input	build/d/SONIC/adlib/INIT.C	165	STUPID	#ifdef STUPID
+SONIC	Source or build input	build/d/SONIC/build/DOITALL.BAT	13	stupid	@rem variables respectivly. Unfortunately DOS is too stupid to let me
+SONIC	Source or build input	build/d/SONIC/build/DOITALL.BAT	126	stupid	@echo variables respectivly. Unfortunately DOS is too stupid to let me
+SONIC	Source or build input	build/d/SONIC/cpl/midi/MAP.C	783	brain dead	// brain dead algorithm for device list
+SONIC	Source or build input	build/d/SONIC/cpl/midi/MIDI.C	154	STUPID	#ifdef STUPID
+SONIC	Source or build input	build/d/SONIC/cpl/midi/MIDI.C	156	stupid	* ComboBox String Lookup, written because we were stupid and
+SONIC	Source or build input	build/d/SONIC/cpl/midi/MIDI.H	11	stupid	/* we were stupid and let an intern code the mapper */
+SONIC	Source or build input	build/d/SONIC/cpl/midi/MIDI.H	12	STUPID	#define STUPID
+SONIC	Source or build input	build/d/SONIC/cpl/midi/MIDI.H	49	STUPID	#ifdef STUPID
+SONIC	Source or build input	build/d/SONIC/cpl/midi/MIDIMAP.C	224	kludge	// This kludge is here in case MMSYSTEM crashes inside one of the
+SONIC	Source or build input	build/d/SONIC/cpl/sound/SND.C	170	stupid	// remove the stupid trailing '/'
+SONIC	Source or build input	build/d/SONIC/mmsystem/INIT.C	271	stupid	/* make sure value isn't something stupid */
+SONIC	Source or build input	build/d/SONIC/mmsystem/INIT.C	307	stupid	/* make sure value isn't something stupid */
+SONIC	Source or build input	build/d/SONIC/mmsystem/MCI.C	1539	Kludge	// Kludge the sound name for SOUND
+SONIC	Source or build input	build/d/SONIC/mmsystem/MCI.C	1599	Kludge	// Kludge the type number for SYSINFO
+SONIC	Source or build input	build/d/SONIC/mplayer/INIT.C	384	STUPID	* THIS IS A WINDOWS STUPID BUG!!! It returns size minus two!!
+SONIC	Source or build input	build/d/SONIC/mpu401/INITA.ASM	259	Believe it or not	; (enabled or disabled) to verify settings. Believe it or not, it is
+SONIC	Source or build input	build/d/SONIC/mpu401/INITA.ASM	264	STUPID	; PROOF AS POSSIBLE! DO NOT DO STUPID THINGS! THIS IS *VERIFYING*
+SONIC	Source or build input	build/d/SONIC/sndblst1/INITA.ASM	516	Believe it or not	; (enabled or disabled) to verify settings. Believe it or not, it is
+SONIC	Source or build input	build/d/SONIC/sndblst1/INITA.ASM	521	STUPID	; PROOF AS POSSIBLE! DO NOT DO STUPID THINGS! THIS IS *VERIFYING*
+SONIC	Source or build input	build/d/SONIC/sndblst2/INITA.ASM	605	Believe it or not	; (enabled or disabled) to verify settings. Believe it or not, it is
+SONIC	Source or build input	build/d/SONIC/sndblst2/INITA.ASM	610	STUPID	; PROOF AS POSSIBLE! DO NOT DO STUPID THINGS! THIS IS *VERIFYING*
+SONIC	Source or build input	build/d/SONIC/soundrec/SERVER.C	1197	Don't ask me why	/* Don't ask me why we do this even if it is untitled... */
+SONIC	Source or build input	build/d/SONIC/soundrec/WAVE.C	916	stupid	// windows is soo stupid and will re-draw the scrollbar even
+WIN31	Source or build input	build/d/WIN31/apps/cardfile/DIAL.C	300	stupid	* as of now this is a very stupid function. a valid number has to
+WIN31	Source or build input	build/d/WIN31/apps/clipbrd/CLIPBRD.C	120	stupid	/* Some stupid app forgot to close the clipboard */
+WIN31	Source or build input	build/d/WIN31/apps/games/sol/BACK.C	161	KLUDGE	if(!_FLoadBand(ibnd, y)) // KLUDGE:, should back out gracefully
+WIN31	Source or build input	build/d/WIN31/apps/games/sol/GAME.C	175	KLUDGE	// KLUDGE: in col render, we redraw the column after a selection
+WIN31	Source or build input	build/d/WIN31/apps/games/sol/KLOND.C	29	KLUDGE	/* KLUDGE to get klondike going */
+WIN31	Source or build input	build/d/WIN31/apps/games/sol/KLOND.C	658	kludge	// 3 is a kludge value here
+WIN31	Source or build input	build/d/WIN31/apps/games/sol/KLOND.C	906	kludge	if(abs(ptV.x) < 15) /* kludge so doesn't bounce forever */
+WIN31	Source or build input	build/d/WIN31/apps/games/winmine/MAIN.C	92	XYZZY	#define XYZZY
+WIN31	Source or build input	build/d/WIN31/apps/games/winmine/MAIN.C	95	XYZZY	"char szXYZZY[cchXYZZY] = ""XYZZY"";"
+WIN31	Source or build input	build/d/WIN31/apps/games/winmine/MAIN.C	560	XYZZY	#ifdef XYZZY
+WIN31	Source or build input	build/d/WIN31/apps/games/winmine/MAIN.C	634	XYZZY	#ifdef XYZZY
+WIN31	Source or build input	build/d/WIN31/apps/recorder/RECORDER.C	358	brain-dead	icon can send us into a brain-dead menu mode which never
+WIN31	Source or build input	build/d/WIN31/apps/recorder/RECORDLL.C	276	kludge	BBOOL bFudgeMouse=FALSE; /* TRUE if must kludge MOUSEMOVE message */
+WIN31	Source or build input	build/d/WIN31/apps/recorder/RECORDLL.C	277	kludge	BBOOL bFudged=FALSE; /* TRUE if just did kludge MOUSEMOVE */
+WIN31	Source or build input	build/d/WIN31/apps/setup/common/GINSTAL.C	1094	stupid	* NOTE : If OEM is stupid enough to put explicit disk reference
+WIN31	Source or build input	build/d/WIN31/apps/setup/dos/DSUINF.C	1596	stupid	* Does that stupid network screen
+WIN31	Source or build input	build/d/WIN31/apps/setup/dos/DSUINST.ASM	263	stupid	; will not make my pop-up's look stupid.
+WIN31	Source or build input	build/d/WIN31/apps/setup/dos/DSUSCRN.ASM	187	kludge	;* * kludge to find the old screen attribute
+WIN31	Source or build input	build/d/WIN31/apps/setup/dos/DSUUTIL.C	1011	Stupid	/* Stupid hack, if mouse systems mouse is installed, automatically install
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/WS.C	750	stupid	// put this in the _TEXT segment for the stupid C runtimes
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/WSINIT.C	112	stupid	// we get an internal compiler error C1001 - stupid cl.
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/WSINIT.WBC	112	stupid	// we get an internal compiler error C1001 - stupid cl.
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/WSSMARTD.C	187	Paranoid	default: /* Paranoid default. */
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/WSUTYPES.H	54	stupid	// so that we can update the stupid thing.
+WIN31	Source or build input	build/d/WIN31/apps/terminal/KEYBOARD.C	124	Brain Dead	// Brain Dead mucking with our lParam values or CHARS
+WIN31	Source or build input	build/d/WIN31/apps/write/CHNGWIN.C	142	kludge	vhMenu = GetMenu(hWnd); // kludge patch cause Write does its own
+WIN31	Source or build input	build/d/WIN31/apps/write/CLIPBRD2.C	135	Believe it or not	/* Believe it or not, we have to check the vfOwnClipboard flag AGAIN.
+WIN31	Source or build input	build/d/WIN31/apps/write/D_DISP.C	1478	kludge	/* Special kludge for graphics paras */
+WIN31	Source or build input	build/d/WIN31/apps/write/D_DISP.C	1484	kludge	{ /* Special kludge for an insert point at the end of a line */
+WIN31	Source or build input	build/d/WIN31/apps/write/D_FORM1.C	872	kludge	/* Speed kludge for spaces */
+WIN31	Source or build input	build/d/WIN31/apps/write/D_FORM1.C	1916	kludge	/* outside the range we hold in our table - kludge it */
+WIN31	Source or build input	build/d/WIN31/apps/write/D_FORM1.C	2077	kludge	/* outside the range we hold in our table - kludge it */
+WIN31	Source or build input	build/d/WIN31/apps/write/D_SELEC2.C	95	kludge	/* Special kludge for picture paragraphs */
+WIN31	Source or build input	build/d/WIN31/apps/write/DIAREPAG.C	242	kludge	call is a kludge to force the redisplay of the first line of the page. */
+WIN31	Source or build input	build/d/WIN31/apps/write/DIAREPAG.C	441	kludge	/* This is a kludge to remove a possible page indicator on the line after
+WIN31	Source or build input	build/d/WIN31/apps/write/DIAREPAG.C	489	kludge	/* This is a kludge to force the first line after the page mark to
+WIN31	Source or build input	build/d/WIN31/apps/write/DISP.C	1389	kludge	/* Special kludge for graphics paras */
+WIN31	Source or build input	build/d/WIN31/apps/write/DISP.C	1395	kludge	{ /* Special kludge for an insert point at the end of a line */
+WIN31	Source or build input	build/d/WIN31/apps/write/EDIT.C	139	kludge	/* Special kludge for graphics paragraphs */
+WIN31	Source or build input	build/d/WIN31/apps/write/EDIT.C	688	kludge	/* Special kludge for graphics paragraphs */
+WIN31	Source or build input	build/d/WIN31/apps/write/EDIT.C	962	kludge	/* The use of vuab.itxb is a kludge to determine if the undo block is
+WIN31	Source or build input	build/d/WIN31/apps/write/FILEUTIL.C	231	kludge alert	/* kludge alert: if dtyNormNoExt then don't add extension unless
+WIN31	Source or build input	build/d/WIN31/apps/write/FONTDLG.C	159	KLUDGE alert	rgb[1] = cf.iPointSize / 10 * 2; /* KLUDGE alert */
+WIN31	Source or build input	build/d/WIN31/apps/write/FORM1.C	719	kludge	/* Speed kludge for spaces */
+WIN31	Source or build input	build/d/WIN31/apps/write/FORM1.C	1504	kludge	/* outside the range we hold in our table - kludge it */
+WIN31	Source or build input	build/d/WIN31/apps/write/INITMMW.C	176	kludge	This is heaping kludge upon kludge in the effort to be backwards
+WIN31	Source or build input	build/d/WIN31/apps/write/INSERTCO.C	172	kludge	"""10-point kludge"". We don't want to change the default font"
+WIN31	Source or build input	build/d/WIN31/apps/write/KANJI.H	22	kludge	/* And the kludge value to be used. */
+WIN31	Source or build input	build/d/WIN31/apps/write/LOADFONT.C	387	KLUDGE ALERT	/* KLUDGE ALERT: To accomodate Windows inability to make synthesized
+WIN31	Source or build input	build/d/WIN31/apps/write/OBJ2.C	324	Kludge	another object. Kludge is to set this flag to inhibit.
+WIN31	Source or build input	build/d/WIN31/apps/write/OPEN.C	345	stupid	/* stupid kludge management (6.21.91) v-dougk */
+WIN31	Source or build input	build/d/WIN31/apps/write/OPEN.C	398	KLUDGE	/* KLUDGE to load word files, which don't have ffntb entries. */
+WIN31	Source or build input	build/d/WIN31/apps/write/RUNNING.C	421	kludge	the vchpSel kludge */
+WIN31	Source or build input	build/d/WIN31/apps/write/SELECT.C	495	kludge	{ /* Yet another 10 point kludge -- get default props
+WIN31	Source or build input	build/d/WIN31/apps/write/SELECT.C	502	kludge	/* 10 point kludge: make typing before picture non-vchpNormal */
+WIN31	Source or build input	build/d/WIN31/apps/write/SELECT.C	679	kludge	Special kludge for selecting a picture:
+WIN31	Source or build input	build/d/WIN31/apps/write/SELECT.C	776	kludge	/* Set if we want to kludge the insert point at the end of *pedl */
+WIN31	Source or build input	build/d/WIN31/apps/write/SELECT2.C	91	kludge	/* Special kludge for picture paragraphs */
+WIN31	Source or build input	build/d/WIN31/apps/write/TRANS2.C	189	kludge	/* Memory kludge: To assure that we can actually save this file under low
+WIN31	Source or build input	build/d/WIN31/apps/write/TRANS2.C	677	KLUDGE	/* KLUDGE: If the doc does not contain at least one complete para,
+WIN31	Source or build input	build/d/WIN31/apps/write/TRANS2.C	804	KLUDGE	/* KLUDGE: We have running head indents relative to the
+WIN31	Source or build input	build/d/WIN31/apps/write/TRANS2.C	832	KLUDGE	/* KLUDGE: We have running head indents relative to the
+WIN31	Source or build input	build/d/WIN31/apps/write/TRANS3.C	1395	kludge	#ifdef GREGC /* kludge to get around the windows kernel bug for now */
+WIN31	Source or build input	build/d/WIN31/apps/write/UNDO.C	529	kludge	/* This is a kludge to indicate that this is an undone ruler change.
+WIN31	Source or build input	build/d/WIN31/apps/write/WWDEFS.H	73	kludge	/* must be at end of struct, see cwWWDclr kludge below */
+WIN31	Source or build input	build/d/WIN31/core/debug/toolhelp/TERMINAT.ASM	100	ugly hack	jz TA_NukeCurrent ;No, don't do this ugly hack
+WIN31	Source or build input	build/d/WIN31/core/gdi/AMACROS.INC	385	stupid	;genrcc s ; stupid thing conflicts with jmps for 'jmp short'!!!!
+WIN31	Source or build input	build/d/WIN31/core/gdi/CLIPLINE.ASM	631	stupid	; // in the up direction, due to the stupid way things are done, the scans
+WIN31	Source or build input	build/d/WIN31/core/gdi/CLIPLINE.ASM	1251	stupid	; in the up direction, due to the stupid way things are done, the scans do
+WIN31	Source or build input	build/d/WIN31/core/gdi/CLIPLINE.ASM	2021	kludge	jmp XMajorLine ;kludge for jump problems
+WIN31	Source or build input	build/d/WIN31/core/gdi/COLOR.ASM	139	stupid	; if this is USER's stupid bit asking for light gray, pass it down as is
+WIN31	Source or build input	build/d/WIN31/core/gdi/COLOR.ASM	248	stupid	; be a win2 app compiled with a stupid RGB() macro that didn't zero out
+WIN31	Source or build input	build/d/WIN31/core/gdi/DIBSIMS.ASM	226	kludge	bx_ColTab equ byte ptr ss:[0] ; kludge to force SS: override of xlatb
+WIN31	Source or build input	build/d/WIN31/core/gdi/ESC.ASM	870	stupid	; addendum: due to at least one app the does try stupid escapes on displays
+WIN31	Source or build input	build/d/WIN31/core/gdi/FONTENG2.ASM	505	brain-dead	;This is the huge segment handling code. Thanks to the brain-dead 8086
+WIN31	Source or build input	build/d/WIN31/core/gdi/POLYGON.ASM	422	brain-dead	cmp lpNumPoints.sel, 0 ;let's not be brain-dead. leave
+WIN31	Source or build input	build/d/WIN31/core/gdi/POLYHELP.C	113	sacrifice	// sacrifice accuracy by choosing not to multiply dminor by 2.
+WIN31	Source or build input	build/d/WIN31/core/kernel/DOSINIT.ASM	1001	kludge	add di, 3 ; kludge for the size of desired string
+WIN31	Source or build input	build/d/WIN31/core/kernel/LDINT.ASM	861	Stupid	; Stupid program has referenced garbage...
+WIN31	Source or build input	build/d/WIN31/core/kernel/LDINT.ASM	1004	Stupid	; Stupid segment loader was unable to load the segment!!!
+WIN31	Source or build input	build/d/WIN31/core/kernel/LDUTIL.ASM	251	brain-dead	; Same as MyAlloc, except for non-brain-dead size parameter
+WIN31	Source or build input	build/d/WIN31/core/kernel/UP.C	968	stupid	* the stupid program put garbage on the end.
+WIN31	Source or build input	build/d/WIN31/core/kernel/UP.C	1108	stupid	* the stupid program put garbage on the end.
+WIN31	Source or build input	build/d/WIN31/core/kernel/USERPRO.ASM	407	Stupid	xor ax, ax ; Stupid bug fixed.
+WIN31	Source or build input	build/d/WIN31/core/lz/lzexpand/LZCOPY.C	149	stupid	** Alias for LZCopy(). This is stupid. Originally, LZCopy() and
+WIN31	Source or build input	build/d/WIN31/core/shell/library/DBF.C	19	PARANOID	#define PARANOID
+WIN31	Source or build input	build/d/WIN31/core/shell/library/DBF.C	27	PARANOID	#ifdef PARANOID
+WIN31	Source or build input	build/d/WIN31/core/shell/library/DBF.C	28	PARANOID	#undef PARANOID
+WIN31	Source or build input	build/d/WIN31/core/shell/library/DBF.C	642	PARANOID	#ifdef PARANOID
+WIN31	Source or build input	build/d/WIN31/core/shell/library/WATSON.C	147	tickled	// We're being tickled. Only advance tickle counter if we haven't
+WIN31	Source or build input	build/d/WIN31/core/shell/library/WATSON.C	148	tickled	// been tickled since the dialog opened. Set up the effect for this
+WIN31	Source or build input	build/d/WIN31/core/shell/progman/PMGSEG.C	106	PARANOID	#ifdef PARANOID
+WIN31	Source or build input	build/d/WIN31/core/shell/progman/PMGSEG.C	397	PARANOID	#ifdef PARANOID
+WIN31	Source or build input	build/d/WIN31/core/shell/progman/PMGSEG.C	557	PARANOID	#ifdef PARANOID
+WIN31	Source or build input	build/d/WIN31/core/shell/progman/PMGSEG.C	794	PARANOID	#ifdef PARANOID
+WIN31	Source or build input	build/d/WIN31/core/shell/progman/PMGSEG.C	872	PARANOID	#ifdef PARANOID
+WIN31	Source or build input	build/d/WIN31/core/shell/progman/PMGSEG.C	1823	PARANOID	#ifdef PARANOID
+WIN31	Source or build input	build/d/WIN31/core/shell/progman/PMGSEG.C	2533	stupid	// stupid users from hosing themselves.
+WIN31	Source or build input	build/d/WIN31/core/shell/progman/PMGSEG.C	2909	stupid	// work around stupid c6a bug
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/WFDISK.ASM	231	stupid	; Intensely stupid DOS 4.0 hack -
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/WFDISK.ASM	327	stupid	; Intensely stupid DOS 4.0 hack -
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/WFDISK.ASM	824	Stupid	; Stupid IBM has documented INCORRECTLY the readdasdtype call to INT 13. The
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/WFDISK.ASM	849	stupid	; Doubly stupid IBM spins the drive for this call and potentially returns the
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/WFDLGS.C	499	Kludge alert	Kludge alert: xTreeMax is a single var representing the width of
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/WFDRIVES.C	440	stupid	// now figure out where to put that stupid volume string
+WIN31	Source or build input	build/d/WIN31/core/user/MNCOMPUT.C	92	stupid	The stupid optimizer generates code assuming itemWidth is 0 even
+WIN31	Source or build input	build/d/WIN31/core/user/WINLANG.ASM	621	stupid	inc cx ; take care of the stupid case of sign propagation
+WIN31	Source or build input	build/d/WIN31/core/user/WINLANG.ASM	644	stupid	inc cx ; take care of the stupid case of sign propagation
+WIN31	Source or build input	build/d/WIN31/core/user/WMCARET.C	599	kludge	/* kludge - for Something Good's Katana. */
+WIN31	Source or build input	build/d/WIN31/core/user/WMCLASS.C	209	Stupid	/* Stupid hosebag slackers who don't know their behind from a bool.
+WIN31	Source or build input	build/d/WIN31/core/winoldap/grabbers/cpqavga/vga/DEVINIT.ASM	85	kludge	; should remove this kludge.
+WIN31	Source or build input	build/d/WIN31/core/winoldap/grabbers/ega/DEVINIT.ASM	64	kludge	call EnableSave ;kludge for 1.03 Winoldap
+WIN31	Source or build input	build/d/WIN31/core/winoldap/grabbers/vga/DEVINIT.ASM	85	kludge	; should remove this kludge.
+WIN31	Source or build input	build/d/WIN31/core/winoldap/setup/FILESIZE.ASM	143	kludge	add di, 3 ; kludge for the size of desired string
+WIN31	Source or build input	build/d/WIN31/core/winoldap/setup/WIN.ASM	3989	STUPID	mov swindir.off,0 ; FOR STUPID WORDSTAR guys.
+WIN31	Source or build input	build/d/WIN31/drivers/display/1plane/bw/cgaherc/SCANLINE.ASM	549	stupid	jmp short comp_scan_exit ;I hate needing these stupid vectors
+WIN31	Source or build input	build/d/WIN31/drivers/display/1plane/bw/ega/SCANLINE.ASM	552	stupid	jmp short comp_scan_exit ;I hate needing these stupid vectors
+WIN31	Source or build input	build/d/WIN31/drivers/display/4plane/SCANLINE.ASM	739	stupid	jmp short comp_scan_exit ;I hate needing these stupid vectors
+WIN31	Source or build input	build/d/WIN31/drivers/display/4plane/SPECIAL.INC	1843	have a beer	ret ;we're done, go home, have a beer.
+WIN31	Source or build input	build/d/WIN31/drivers/display/8plane/v7vga/src/MACROS.MAC	293	stupid	; does a shourt jump, (stupid masm!)
+WIN31	Source or build input	build/d/WIN31/drivers/display/8plane/v7vga/src/RGB2IPC.ASM	101	kludge	; Temp kludge for the rewrite ;
+WIN31	Source or build input	build/d/WIN31/drivers/display/8plane/xga/asm/SPRITE.ASM	708	yukky	; have power!! How about pukey pink or yukky yellow ! Okay, Okay white then.
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/801/BUS8255.ASM	492	stupid	out dx,al ; stupid thing
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/801/PS2.ASM	339	stupid	; code to prevent the stupid assembler from complaining (yes,
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/amstrad/BUS8255.ASM	569	stupid	out dx,al ; stupid thing
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/amstrad/PS2.ASM	353	stupid	; code to prevent the stupid assembler from complaining (yes,
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/lmouse/LOGIBUS.ASM	573	stupid	out dx,al ; stupid thing
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/lmouse/PS_TWO.ASM	416	stupid	; code to prevent the stupid assembler from complaining (yes,
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/spag/CURSOR.ASM	1887	Kludge alert	PatchCallflip_di equ $ ; Kludge alert!! Patch in call
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/spag/CURSOR.ASM	1897	Kludge alert	PatchCallreflip_di equ $ ; Kludge alert!! Patch in call
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/spag/CURSOR.ASM	2352	Kludge alert	PatchCallflip_si equ $ ; Kludge alert!! Patch in call
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/spag/CURSOR.ASM	2360	Kludge alert	PatchCallreflip_si equ $ ; Kludge alert!! Patch in call
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/spag/CURSOR.ASM	2845	kludge	; Super kludge !!
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/spag/EGAINT10.ASM	12	kludge	; tom hensel (Added kludge for VGA to get correct initial 1/16/87 ;
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/spag/EGAINT10.ASM	42	kludge	; tom hensel Fix IBM kludge correctly 08/15/89 ;
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/spag/VIDEO7.ASM	145	kludge	NOP ; kludge to force even in a byte segment
+WIN31	Source or build input	build/d/WIN31/drivers/printers/deskjet/src/DEVMODE.C	1100	kludge	/* This is a true kludge: it comes from a history of
+WIN31	Source or build input	build/d/WIN31/drivers/printers/deskjet/src/FONTBLD.C	1607	brain-dead	"* 0 is used for ""None"", so do a semi-brain-dead conversion."
+WIN31	Source or build input	build/d/WIN31/drivers/printers/finstall/ink/_KLUDGE.H	2	kludge	* $kludge.h
+WIN31	Source or build input	build/d/WIN31/drivers/printers/generic/convert/SUPPORT.C	123	Kludge	// Kludge to get handle when element is not an array.
+WIN31	Prose or data	build/d/WIN31/drivers/printers/generic/minidriv/panson24/HISTORY.TXT	4	puke	the KX-p1624 printer may puke and die. Panasonic is aware of this
+WIN31	Source or build input	build/d/WIN31/drivers/printers/generic/unidrv/ENABLE.C	1026	stupid	// stupid way to find out if DIB driver is present
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/DEVMODE.C	1830	kludge	/* This is a true kludge: it comes from a history of
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/DEVMODE.C	3057	kludge	/* This is a kludge for Type Director. TD looks for the keyword
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/DIBTODEV.C	405	kludge	"DBMSG((""First kludge fixup, xoffset incremented 1\n""));"
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/DIBTODEV.C	421	Kludge	"DBMSG((""DIBTODEV.C - 2nd Kludge clip moved %d, dest %d\n"","
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/DUMP.C	635	kludge	/* NOTE: There is a kludge here -- a negative value in the
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/DUMP.C	940	kludge	/* NOTE: There is a kludge here -- a negative
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/FONTBLD.C	1364	brain-dead	"* 0 is used for ""None"", so do a semi-brain-dead conversion."
+WIN31	Source or build input	build/d/WIN31/drivers/printers/pstt/TEXT.C	1118	puke	* soft fonts per page or printer will puke !!
+WIN31	Source or build input	build/d/WIN31/drivers/printers/pstt/TTFONT.C	564	Stupid	** '0's and a cleartomark operator. Stupid but that's the way it is.
+WIN31	Source or build input	build/d/WIN31/sdk/commdlg/PARSE.C	89	stupid	if ((*++lpstr != '\\') && (*lpstr != '/')) /* unless it's stupid */
+WIN31	Source or build input	build/d/WIN31/sdk/ddeml/STDPTCL.C	513	stupid	// NACKS are properly freed by the 'poker' (how stupid!)
+WIN31	Source or build input	build/d/WIN31/sdk/ole/server/GIVE2GDI.ASM	76	Kludge	;** Kludge a call to GlobalReAlloc with GDI as caller **
+WIN31	Source or build input	build/d/WIN31/win386d/include/VMMSYS.INC	201	Stupid	CB_RVMID dd ? ; Stupid VMID thing that everone wants
+WIN31	Source or build input	build/d/WIN31/win386d/vmdosapp/TTYEXEC.ASM	711	Stupid	; Check extension if enabled. This prevents Mr. Stupid USER via
+WIN31	Source or build input	build/d/WIN31/win386d/vmdosapp/TTYEXEC.ASM	712	stupid	; a bogus PIF, or Mr. stupid WINAPP via WinExec API from running
+WIN31	Source or build input	build/d/WIN31/win386d/vmdosapp/TTYEXEC.ASM	932	stupid	; HACK HACK HACK Sleaze. This is for a stupid Win 3.00
+WIN31	Source or build input	build/d/WIN31/win386d/vmm/INT31.ASM	2962	Stupid	test ecx, ecx ; Q: Stupid 0 count?
+WIN31	Source or build input	build/d/WIN31/win386d/vmm/loader/LOADEXE.ASM	1577	STUPID	sti ; STUPID guys who forget to set it
+WIN31	Source or build input	build/d/WIN31/win386d/vmm/loader/LOADEXE.ASM	1621	STUPID	sti ; for STUPID loader who might forget
+WIN31	Source or build input	build/d/WIN31/win386d/vmm/NESTEXEC.ASM	45	Paranoid	; 19-Sep-1989 RAL Paranoid debug code at End_Nest_Exec to make sure the
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/bioshook/BIOSHOOK.ASM	248	Stupid	"; debug_out ""Stupid person!!!!"""
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/bioshook/stub/BHDOSDEV.ASM	468	STUPID	mov dx, offset Not_386_Str ; N: STUPID!
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/biosxlat/BIOSXLAT.ASM	427	stupid	; Very very stupid translation. Must set ES:BX to F000:0000 so the stupid
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/decnb/DECNB.ASM	1032	stupid	; Tell the user that he/she has done something very stupid.
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/decnet/DECNET.ASM	780	stupid	; Tell the user that he/she has done something very stupid.
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/dosmgr/FINDINST.ASM	3406	kludge	add edi, 3 ; kludge for the size of desired string
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/loadhi/COPYINST.ASM	140	paranoid	mov ax, ds ; Just to be paranoid...
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/pagefile/PAGEFILE.ASM	2232	stupid	; Sanity check: make sure this is not called when using a stupid pager
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/pageswap/PAGESWAP.ASM	1874	stupid	; If using a stupid pager, skip all the asynchronus stuff
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/scsi/base/stub/SCDOSDEV.ASM	222	STUPID	mov dx, offset Not386Str ; N: STUPID!
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/v86mmgr/XMS.ASM	3062	stupid	; The HIMEM driver is very stupid. It normally sets BL = 0 on the
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/v86mmgr/XMS.ASM	3066	STUPID	; And of course, in typical STUPID fashion, idiot ISVs, like Microsoft
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/v86mmgr/XMS.ASM	3071	STUPID	; SAME STUPID MISTAKE that the HIMEM driver makes and not zero BL on
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/v86mmgr/XMSINIT.ASM	349	Stupid	; This stupidity is specifically in place for PC-Stupid-Kwik which
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/vdd/VDDINT.ASM	903	stupid	%OUT causes problem in pcmail. The stupid program in fact blanks
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/vdd/VDDOEM.ASM	5192	kludge	mov al,1FH ; kludge for chip bug
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/vddtiga/VDDINT.ASM	893	stupid	%OUT causes problem in pcmail. The stupid program in fact blanks
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/vddtiga/VDDOEM.ASM	5180	kludge	mov al,1FH ; kludge for chip bug
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/vfd/VFD.ASM	148	stupid	; the floppy is being accessed so that they can run some stupid copy protected
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/vfd/VFD.ASM	149	stupid	; programs. We don't really care about these stupid programs, so we will
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/vkd/VAD.ASM	717	STUPID	; 05h 04h <--IBM CLEARS CARRY BUT I REFUSE TO BE THAT STUPID!
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/vkd/VAD.ASM	831	stupid	; A very stupid call that we emulate perfectly. Returns BH = 0
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/vnetbios/VNETBIOS.ASM	893	stupid	; Tell the user that he/she has done something very stupid.
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/vpd/VPD.ASM	1295	paranoid	; A few paranoid MASM tests here. This procedure relys on the fact that
+WIN31	Source or build input	build/d/WIN31/win386r/include/VMMSYS.INC	201	Stupid	CB_RVMID dd ? ; Stupid VMID thing that everone wants
+WIN31	Source or build input	build/d/WIN31/win386r/pifedit/messages/usa/PIFEDIT.RC	174	STUPID	* file name list. Please do not be STUPID!!!!! NO, you cannot change
+WIN31	Source or build input	build/d/WIN31/win386r/vmdosapp/TTYEXEC.ASM	711	Stupid	; Check extension if enabled. This prevents Mr. Stupid USER via
+WIN31	Source or build input	build/d/WIN31/win386r/vmdosapp/TTYEXEC.ASM	712	stupid	; a bogus PIF, or Mr. stupid WINAPP via WinExec API from running
+WIN31	Source or build input	build/d/WIN31/win386r/vmdosapp/TTYEXEC.ASM	932	stupid	; HACK HACK HACK Sleaze. This is for a stupid Win 3.00
+WIN31	Source or build input	build/d/WIN31/win386r/vmm/INT31.ASM	2962	Stupid	test ecx, ecx ; Q: Stupid 0 count?
+WIN31	Source or build input	build/d/WIN31/win386r/vmm/loader/LOADEXE.ASM	1577	STUPID	sti ; STUPID guys who forget to set it
+WIN31	Source or build input	build/d/WIN31/win386r/vmm/loader/LOADEXE.ASM	1621	STUPID	sti ; for STUPID loader who might forget
+WIN31	Source or build input	build/d/WIN31/win386r/vmm/NESTEXEC.ASM	45	Paranoid	; 19-Sep-1989 RAL Paranoid debug code at End_Nest_Exec to make sure the
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/bioshook/BIOSHOOK.ASM	248	Stupid	"; debug_out ""Stupid person!!!!"""
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/bioshook/stub/BHDOSDEV.ASM	468	STUPID	mov dx, offset Not_386_Str ; N: STUPID!
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/biosxlat/BIOSXLAT.ASM	427	stupid	; Very very stupid translation. Must set ES:BX to F000:0000 so the stupid
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/decnb/DECNB.ASM	1032	stupid	; Tell the user that he/she has done something very stupid.
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/decnet/DECNET.ASM	780	stupid	; Tell the user that he/she has done something very stupid.
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/dosmgr/FINDINST.ASM	3406	kludge	add edi, 3 ; kludge for the size of desired string
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/loadhi/COPYINST.ASM	140	paranoid	mov ax, ds ; Just to be paranoid...
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/pagefile/PAGEFILE.ASM	2232	stupid	; Sanity check: make sure this is not called when using a stupid pager
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/pageswap/PAGESWAP.ASM	1874	stupid	; If using a stupid pager, skip all the asynchronus stuff
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/scsi/base/stub/SCDOSDEV.ASM	222	STUPID	mov dx, offset Not386Str ; N: STUPID!
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/v86mmgr/XMS.ASM	3062	stupid	; The HIMEM driver is very stupid. It normally sets BL = 0 on the
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/v86mmgr/XMS.ASM	3066	STUPID	; And of course, in typical STUPID fashion, idiot ISVs, like Microsoft
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/v86mmgr/XMS.ASM	3071	STUPID	; SAME STUPID MISTAKE that the HIMEM driver makes and not zero BL on
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/v86mmgr/XMSINIT.ASM	349	Stupid	; This stupidity is specifically in place for PC-Stupid-Kwik which
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/vdd/VDDINT.ASM	903	stupid	%OUT causes problem in pcmail. The stupid program in fact blanks
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/vdd/VDDOEM.ASM	5192	kludge	mov al,1FH ; kludge for chip bug
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/vddtiga/VDDINT.ASM	893	stupid	%OUT causes problem in pcmail. The stupid program in fact blanks
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/vddtiga/VDDOEM.ASM	5180	kludge	mov al,1FH ; kludge for chip bug
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/vfd/VFD.ASM	148	stupid	; the floppy is being accessed so that they can run some stupid copy protected
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/vfd/VFD.ASM	149	stupid	; programs. We don't really care about these stupid programs, so we will
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/vkd/VAD.ASM	717	STUPID	; 05h 04h <--IBM CLEARS CARRY BUT I REFUSE TO BE THAT STUPID!
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/vkd/VAD.ASM	831	stupid	; A very stupid call that we emulate perfectly. Returns BH = 0
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/vnetbios/VNETBIOS.ASM	893	stupid	; Tell the user that he/she has done something very stupid.
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/vpd/VPD.ASM	1295	paranoid	; A few paranoid MASM tests here. This procedure relys on the fact that
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/fcmanage/FCSUPPOR.C	670	KLUDGE	/* KLUDGE: WILL NOT WORK FOR MAGNETIC UPDATE!!!! (why? -Tom) */
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/frame/FRSRCH.C	292	ugly hack	/* Horrible, ugly hack: we do not draw highlights for secondary windows.
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/nav/BINDING.C	1070	UGLY HACK	UGLY HACK ALERT!!!
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/HELPER.C	982	KLUDGE ALERT	// vvv REVIEW: KLUDGE ALERT - HACK ALERT vvv
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/HELPER.C	986	kludge	// This kludge is so that history has the old TLP when JumpTLP is
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/HELPER.C	1013	KLUDGE ALERT	// ^^^ REVIEW: KLUDGE ALERT - HACK ALERT ^^^
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/HELPER.C	1198	KLUDGE ALERT	* vvv REVIEW: KLUDGE ALERT - HACK ALERT vvv
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/HELPER.C	1216	KLUDGE ALERT	* ^^^ REVIEW: KLUDGE ALERT - HACK ALERT ^^^
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/VLB.C	101	kludge	++msrs.itemHeight; /* kludge to avoid compiler optimization! */
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/VLB.C	141	kludge	++msrs.itemHeight; /* kludge to avoid compiler optimization! */
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winpmlyr/FONTLYR.C	151	stupid	* stupid name for the function.
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winpmlyr/IMBED.C	184	UGLY HACK	UGLY HACK ALERT!!!
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	658	stupid	it, a terrible stupid catastrophe occured, and the idea was lost
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	2315	stupid	Before you start thinking that this is a stupid thing to do, and all my
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	2356	stupid	Before you start thinking that this is a stupid thing to do, and all my
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3114	Stupid	[ scene: Caption Stupid and Goto are standing on the sunny deck, watching
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3121	Stupid	Stupid: Don't they make a pretty couple, Goto?
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3125	Stupid	Stupid: Goto? What's wrong?
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3127	Stupid	Goto: Uh, I can't see them, Captian Stupid. Perhaps if you put your
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3130	Stupid	[ Stupid puts his hat on. ]
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3135	Stupid	Stupid: Yes.
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3177	Stupid	[ ... plus some others... focus back on Stupid and Goto as Julia arrives
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3180	Stupid	Stupid: Goto, I think we can shove off now.
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3190	Stupid	Stupid: Well, Julia?
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3195	Stupid	Stupid: I have every faith in you, Julia. Go to it!
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3199	Stupid	Stupid: Uh, yeah. Make it so.
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3266	Stupid	Stupid: Yes, it's good to see everyone happy again. I guess you have
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3330	stupid	stupid puns and aweful jokes, that the reader may die of a coronary.
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	4726	stupid	stupid creative
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	5176	stupid	Where Alf, the stupid muppet ran
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/zeck/ZECK.C	168	kludge	ulAddress = ulDiskBlock << 11; /* kludge, does it really work? */
+WINHELP	Source or build input	build/d/_CD/winhelp/thctools/src/spooler/SPOOLER.C	606	stupid	* Simple, stupid routine to simply concatenate one file onto the end of
+WINHELP	Source or build input	build/d/_CD/winhelp/thctools/src/spooler/SPOOLER.C	692	stupid	// Couldn't synthesize one from the subject, so we'll try a stupid name,
+WINHELP	Source or build input	build/d/_CD/winhelp/thctools/suite/WINHELP.WTD	275	fubar	' Example: fubar% = FSetHelpDefault ()

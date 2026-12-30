@@ -1,0 +1,259 @@
+﻿CD area	File kind	Staged file	Line	Match	Original line (whitespace normalized)
+DOS	Source or build input	build/d/_CD/dos/dev/himem/HIMEM2.ASM	400	crap	jmp IDFlushMe ; so crap out
+DOS	Source or build input	build/d/_CD/dos/dev/himem/HIMEM2.ASM	978	damn	; Just allocate the damn BIM memory now. (Used to be a big headache
+DOS	Source or build input	build/d/_CD/dos/dev/himem/HIMEM2.ASM	1110	damn	; a good idea to test the whole damn thing, but a lot more work.
+DOS	Source or build input	build/d/_CD/dos/dev/himem/HIMEM2.ASM	1178	damn	; Now we've got to fill the damn block, cuz the
+DOS	Source or build input	build/d/_CD/dos/dev/himem/HIMEM4A.ASM	1238	damn	;* NOW The damn SXXX instructions store the desriptors in a
+DOS	Source or build input	build/d/_CD/dos/dev/ramdrive/AB_MACRO.INC	137	damn	"push dx ; ""damn call above_map zaps these registers"""
+DOS	Source or build input	build/d/_CD/dos/dev/ramdrive/RAMDRIVE.ASM	196	screw up	; 3.04 2/4/90 2M byte ramdisk screws up as file goes off
+DOS	Source or build input	build/d/_CD/dos/dev/ramdrive/RAMDRIVE.ASM	3095	damn	INT 67H ; Damn call ABOVE_MAP zaps BX,DX,AX
+DOS	Source or build input	build/d/_CD/dos/dev/ramdrive/RAMDRIVE.ASM	3183	damn	INT 67H ; Damn call ABOVE_MAP zaps BX,DX,AX
+SONIC	Source or build input	build/d/SONIC/cpl/drivers/sulib/DOS.ASM	446	fuck	; is not reliable under DOS versions 4.00 and 4.01. (IBM fuck-up).
+SONIC	Source or build input	build/d/SONIC/cpl/drivers/sulib/INFPARSE.C	390	crap	while (ISWHITE(*npszData)) // suck out the crap.
+SONIC	Source or build input	build/d/SONIC/cpl/midi/MAP.C	335	fuck	// !!!this is fucked if a map goes to multiple physical devices
+SONIC	Source or build input	build/d/SONIC/mciseq/LIST.C	222	fuck	"OutputDebugStr(""**** List code fucked *****\r\n"");"
+SONIC	Source or build input	build/d/SONIC/mmsystem/MCISYS.C	1263	crap	// If the type was derived then skip all this crap
+SONIC	Source or build input	build/d/SONIC/mmsystem/STACK.ASM	213	hell phrase	; get the hell out.
+SONIC	Source or build input	build/d/SONIC/mmsystem/STACK.ASM	416	hell phrase	; get the hell out.
+SONIC	Source or build input	build/d/SONIC/mplayer/MCI.C	766	bloody	* If no device is currently open, then there's not much bloody point
+SONIC	Source or build input	build/d/SONIC/mplayer/SSCROLL.C	312	bloody	Draw the bloody scrollbar
+SONIC	Source or build input	build/d/SONIC/mplayer/SSCROLL.C	661	bloody	// the bloody thing.
+SONIC	Source or build input	build/d/SONIC/mplayer/SSCROLLI.H	5	crap	Internal crap for scrollbars.
+SONIC	Source or build input	build/d/SONIC/mplayer/SSCROLLT.C	308	screw up	// otherwise our redrawing can get screwed up.
+SONIC	Source or build input	build/d/SONIC/mpu401/MPU401.ASM	463	damn	sti ; turn the damn interrupts ON
+SONIC	Source or build input	build/d/SONIC/speaker/WAVES.C	128	screw up	// wave playback screws up the system clock.
+SONIC	Source or build input	build/d/SONIC/timer/LIBINIT.ASM	28	shit	"; also known as ""MAGIC SHIT THAT SAVED MY BALLS"" - Glenn Steffler 2/7/90"
+SONIC	Source or build input	build/d/SONIC/timer/LIBINIT.ASM	60	shit, hell phrase	; END of nasty shit wierdness stuff that made my life a living hell...
+WIN31	Source or build input	build/d/WIN31/apps/calc/SCICOMM.C	445	hell phrase	/* know if I can explain what the hell I did here... */
+WIN31	Source or build input	build/d/WIN31/apps/recorder/RECORDLL.C	1115	bitch	/* bitch about everything except mouse move to
+WIN31	Source or build input	build/d/WIN31/apps/recorder/RINIT.C	300	bitch	/* already a mess - don't bitch about hot key too */
+WIN31	Source or build input	build/d/WIN31/apps/setup/common/BOOTUTIL.C	58	fuck	* path statement. The path can be in about a million fucked up forms
+WIN31	Source or build input	build/d/WIN31/apps/setup/common/BOOTUTIL.C	95	crap	/* There may be extraneous crapola here so lets rid ourselvs of it. */
+WIN31	Source or build input	build/d/WIN31/apps/setup/common/CURDIR.INC	41	screw up	curdirlen_4X EQU Size CURDIR_list ; Needed for screwed up
+WIN31	Source or build input	build/d/WIN31/apps/setup/common/DOS.ASM	630	fuck	; is not reliable under DOS versions 4.00 and 4.01. (IBM fuck-up).
+WIN31	Source or build input	build/d/WIN31/apps/setup/common/INFPARSE.C	488	crap	while (ISWHITE(*npszData)) // suck out the crap.
+WIN31	Source or build input	build/d/WIN31/apps/setup/common/TEST.C	96	hell phrase	iRamdrive = 4444; // What the hell, why not add a ramdrive to !
+WIN31	Source or build input	build/d/WIN31/apps/setup/dos/DSUINF.C	1784	crap	/* Now we have all the version 3.0 compatible crap... look to see if there
+WIN31	Source or build input	build/d/WIN31/apps/setup/dos/DSUSCRN.ASM	293	screw up	;* * will screw up any pre-initialized rgca pointers
+WIN31	Source or build input	build/d/WIN31/apps/setup/spart/PARTCHK.ASM	345	fuck	jc ExtPartitionCheckDone ; BIOS is fucking with us - give up
+WIN31	Source or build input	build/d/WIN31/apps/setup/spart/SPART.C	30	crap	* get rid of all clib stuff, including file io crap (use windows
+WIN31	Source or build input	build/d/WIN31/apps/setup/spart/SPART.C	1162	crap	// and does all the appropriate rounding crap (and compensates
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/rtf/QA.C	7	crap	| MAKEFILE - App makefile (unix make, none of this dos crap) |
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/WSFONT.C	309	shit	if ( bXlat ) { // shit! translation occured, use setup.inf, not pinf.
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/WSINIT.C	110	screw up	// This macro is way screwed up because if we do a:
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/WSINIT.C	659	crap	// ega.sys crap
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/WSINIT.WBC	110	screw up	// This macro is way screwed up because if we do a:
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/WSINIT.WBC	672	crap	// ega.sys crap
+WIN31	Source or build input	build/d/WIN31/apps/setup/win/WSSET.C	1505	damn	/* locate the damned file
+WIN31	Source or build input	build/d/WIN31/apps/terminal/DYNACOMM.H	859	shit	/* int messageLength; mbbx: dumb shit */
+WIN31	Source or build input	build/d/WIN31/apps/terminal/DYNACOMM.H	1025	shit	/* HDC memPort; mbbx 2.00: old, dumb shit */
+WIN31	Source or build input	build/d/WIN31/apps/terminal/DYNACOMM.H	1047	shit	/* HBITMAP memBitMap; mbbx 2.00: old, dumb shit */
+WIN31	Source or build input	build/d/WIN31/apps/terminal/DYNACOMM.H	1255	shit	/* VOID initMemPort(); mbbx 2.00: old, dumb shit */
+WIN31	Source or build input	build/d/WIN31/apps/terminal/MODEMINP.C	160	shit	/* mbbx: what is this SHIT ?????
+WIN31	Source or build input	build/d/WIN31/apps/write/CACHE.C	185	screw up	screwed up **/
+WIN31	Source or build input	build/d/WIN31/apps/write/CACHE.C	243	screw up	screwed up **/
+WIN31	Source or build input	build/d/WIN31/apps/write/D_FORM1.C	458	screw up	/* The last fetch did not screw up a sequential access. */
+WIN31	Source or build input	build/d/WIN31/apps/write/OBJ.C	927	damn	belong to docScrap). Make damn sure that ObjOpenedDoc is
+WIN31	Source or build input	build/d/WIN31/apps/write/OBJ2.C	1000	screw up	/* cast cause compiler is screwing up */
+WIN31	Source or build input	build/d/WIN31/core/gdi/BRUTE.ASM	1433	screw up	; get screwed up in here
+WIN31	Source or build input	build/d/WIN31/core/gdi/FONTENG2.ASM	792	screw up	jnz GGOExit_10 ;bad font--rasterizer is screwed up
+WIN31	Source or build input	build/d/WIN31/core/gdi/FONTENG2.ASM	949	screw up	inc ax ;screw up on us
+WIN31	Source or build input	build/d/WIN31/core/gdi/FONTENG2.ASM	950	screw up	jz GGOExit ;rasterizer screwed up. Exit
+WIN31	Source or build input	build/d/WIN31/core/gdi/INT2F.ASM	258	screw up	mov dx, WIDTH_HAVE_STD_SIZE ;don't want to screw up our flags
+WIN31	Source or build input	build/d/WIN31/core/gdi/OBJDEL.ASM	179	bastard	call rip_delete_selected_obj ; RIP those bastards!
+WIN31	Source or build input	build/d/WIN31/core/gdi/OBJDEL.ASM	190	bastard	call rip_delete_selected_obj ; RIP those bastards!
+WIN31	Source or build input	build/d/WIN31/core/gdi/obsolete/PATBLT.C	1	shit	shit
+WIN31	Source or build input	build/d/WIN31/core/gdi/SPOOL.C	466	fuck	// valid job handles. this checks for those so we don't fuck ourselves
+WIN31	Source or build input	build/d/WIN31/core/gdi/truetype/src/FSCALER.C	40	damn	<7> 6/1/90 MR Did someone say MVT? Yuck!!! Out, damn routine.
+WIN31	Source or build input	build/d/WIN31/core/gdi/XLATE.ASM	906	damn	xor dx,dx ; this garbage is done because the damn 286
+WIN31	Source or build input	build/d/WIN31/core/gdi/XLATE.ASM	969	damn	xor dx,dx ; this garbage is done because the damn 286
+WIN31	Source or build input	build/d/WIN31/core/kernel/2GMEM.ASM	672	shit	ra_done: ; 3 feb 1990, shit!!+!! this
+WIN31	Source or build input	build/d/WIN31/core/kernel/2GMEM.ASM	767	shit	; !! the following shit was added Tue 06-Feb-1990 01:47:12
+WIN31	Source or build input	build/d/WIN31/core/kernel/2GMEM.ASM	803	shit	; end of shit
+WIN31	Source or build input	build/d/WIN31/core/kernel/2GMOREME.ASM	832	screw up	; do this is rmode as well, but the chance of screw up is
+WIN31	Source or build input	build/d/WIN31/core/kernel/LDBOOT.ASM	2405	screw up	; screws up. We fix it by wiping out the TEMP string if it points
+WIN31	Source or build input	build/d/WIN31/core/kernel/LDOPEN.ASM	2074	crap	mov di, mybuf ; robustness crap
+WIN31	History or listing	build/d/WIN31/core/kernel/LOG.SLM	966	fuck	532823990;DAVIDW;unlock;//D:DAVIDW/KERNEL;;;;You fucked up, not me.
+WIN31	Source or build input	build/d/WIN31/core/shell/control/CONTROL.H	874	fuck	// file so we don't have to do it in every fucking module! what
+WIN31	Source or build input	build/d/WIN31/core/shell/control/CPFONT2.C	27	fuck	* get all fucked up!
+WIN31	Source or build input	build/d/WIN31/core/shell/control/CPOTHER.C	1365	crap	int nPos; /* Used to strip extra crap from pSaverName */
+WIN31	Source or build input	build/d/WIN31/core/shell/control/CPOTHER.C	1415	crap	/* Strip extra crap from description */
+WIN31	Source or build input	build/d/WIN31/core/shell/control/WINSTART.ASM	8	crap	; all the crap the C-runtimes include.
+WIN31	Source or build input	build/d/WIN31/core/shell/cpl/CPL.C	1179	shit	wParam = wParam | 0x20; //!!! fix this for DBCS shit
+WIN31	Source or build input	build/d/WIN31/core/shell/printman/SPOOLAUX.ASM	229	shit, damn	cmp cl,8 ; damn that solar/lunar bullshit anyway...
+WIN31	Source or build input	build/d/WIN31/core/shell/printman/SPOOLUSR.C	60	screw up	spooler state changes from screwing up
+WIN31	Source or build input	build/d/WIN31/core/shell/printman/SPOOLUSR.C	991	shit	* Gets rid of all the window oriented shit...
+WIN31	Source or build input	build/d/WIN31/core/shell/printman/SPOOLUSR.C	2187	shit	/* trap mouse stuff so we can move shit around */
+WIN31	Source or build input	build/d/WIN31/core/shell/taskman/TASKMAN.C	42	shit	/* We gotta make sure the window is valid before doing shit with it. An
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/LFN.H	56	crap	// DOS lfn crap
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/LFN.H	58	crap	/* dos crap */
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/WFDIR.C	1718	shit	// bad shit happens if we change the path
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/WFDIR.C	1855	crap	// the border crap is for the non initial create case
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/WFDLGS2.C	1052	fuck	// absolute path? don't fuck with it!
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/WFINIT.C	906	shit	// turn off critical error bullshit
+WIN31	Source or build input	build/d/WIN31/core/shell/winfile/WINSTART.ASM	8	crap	; all the crap the C-runtimes include.
+WIN31	Source or build input	build/d/WIN31/core/system/SYSTEM.ASM	556	fuck	; is not reliable under DOS versions 4.00 and 4.01. (IBM fuck-up).
+WIN31	Source or build input	build/d/WIN31/core/user/CBMGR.C	300	shit	"/* SHIT! What do we do about ""private"" formats? */"
+WIN31	Source or build input	build/d/WIN31/core/user/CBMGR.C	425	fuck	* Publisher fucked things up by putting bogus meta files into the
+WIN31	Source or build input	build/d/WIN31/core/user/DTBITMAP.C	218	screw up	* drivers that screwed up dibit stuff.
+WIN31	Source or build input	build/d/WIN31/core/user/LAYER.ASM	7	crap	LAYER_INCLUDE=1 ; to suppress including most of the crap in user.inc
+WIN31	Source or build input	build/d/WIN31/core/user/MDIWIN.C	1859	screw up	// Screws up screen when un-minimizing (neilk)...
+WIN31	Source or build input	build/d/WIN31/core/user/MNLOOP.C	678	screw up	* owned it and now, we will cause menu mode to screw up
+WIN31	Source or build input	build/d/WIN31/core/user/MSGLAYER.ASM	7	crap	LAYER_INCLUDE=1 ; to suppress including most of the crap in user.inc
+WIN31	Source or build input	build/d/WIN31/core/user/WINEVENT.ASM	798	screw up	; upstroke of the ENTER or ESC will get lost, thus screwing up
+WIN31	Source or build input	build/d/WIN31/core/user/WINLOOP2.C	194	damn	* ALT-key up message so the damned thing will exit...
+WIN31	Source or build input	build/d/WIN31/core/user/WINMISC1.ASM	5	shit	;* Random Shit *
+WIN31	Source or build input	build/d/WIN31/core/user/WINMISC2.ASM	5	shit	;* Random Shit *
+WIN31	Source or build input	build/d/WIN31/core/user/WINOBJ.C	159	crap	// is this crap necessary?
+WIN31	Source or build input	build/d/WIN31/core/user/WINSBCTL.C	946	shit	/* convert HT value into a move value. This is shitty,
+WIN31	Source or build input	build/d/WIN31/core/user/WINSTRUC.ASM	335	crap	; If the guy is storing crap in the high word, then it must be 123W, storing
+WIN31	Source or build input	build/d/WIN31/core/user/WMCAP3.C	502	screw up	* screws up extended memory stack management.
+WIN31	Source or build input	build/d/WIN31/core/user/WMDC.C	827	bloody	// Whew! Return the bloody DC.
+WIN31	Source or build input	build/d/WIN31/core/user/WMSWP.C	583	shit	// This is the wild part, because of the shitty way that the device
+WIN31	Source or build input	build/d/WIN31/core/user/WMUPDATE.C	692	screw up	/* Spag screwed up and depended on a non-zero return value in their mouse
+WIN31	Source or build input	build/d/WIN31/drivers/display/4plane/BUILDSTR.ASM	839	fuck	mov bx, null_char_offset ;don't get fucked with invalid ebx
+WIN31	Source or build input	build/d/WIN31/drivers/display/4plane/BUILDSTR.ASM	841	fuck	mov ebx, null_char_offset ;don't get fucked with invalid ebx
+WIN31	Source or build input	build/d/WIN31/drivers/display/8plane/8514/source/PGETFONT.ASM	300	shit	push fs ;or else KERNEL shits bricks
+WIN31	Source or build input	build/d/WIN31/drivers/display/8plane/8514/source/RECTNGLE.ASM	44	screw up	;without screwing up the stack
+WIN31	Source or build input	build/d/WIN31/drivers/display/8plane/v7vga/src/BBLT.ASM	701	hell phrase	; then all our locals are corrupt, just get the hell out fast!
+WIN31	Source or build input	build/d/WIN31/drivers/display/8plane/v7vga/src/GETRLE.ASM	31	shit	%out oh shit 2K stack !!!
+WIN31	Source or build input	build/d/WIN31/drivers/dos/bambi/BAMBI.ASM	1165	shit	; Now we've got to copy all of that shit into the cache
+WIN31	Source or build input	build/d/WIN31/drivers/dos/bambi/BAMBI.ASM	1369	damn	; to force the whole damn cache block to be valid.
+WIN31	Source or build input	build/d/WIN31/drivers/dos/bambi/BAMBI.ASM	1705	shit	; Shit! read error. Better invalidate block & bomb!
+WIN31	Source or build input	build/d/WIN31/drivers/dos/bambi/DIRTYWRT.ASM	232	damn	push dx ; damn! MUL needs these registers
+WIN31	Source or build input	build/d/WIN31/drivers/dos/bambi/DIRTYWRT.ASM	375	shit	; Shit! Fatal error on write-behind! Ask user what to do with
+WIN31	Source or build input	build/d/WIN31/drivers/dos/bambi/doubleb/BADPART.ASM	144	fuck	jc PartitionCheckDone ; BIOS is fucking with us - give up
+WIN31	Source or build input	build/d/WIN31/drivers/dos/bambi/doubleb/BADPART.ASM	269	fuck	jc ExtPartitionCheckDone ; BIOS is fucking with us - give up
+WIN31	Source or build input	build/d/WIN31/drivers/dos/bambi/DRVTYPE.ASM	58	screw up	curdirLen EQU Size CURDIR_list ; Needed for screwed up
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/spag/INIT.ASM	896	screw up	; The following test MUST use word values. Otherwise, it screws up on
+WIN31	Source or build input	build/d/WIN31/drivers/mouse/spag/MOUSEVAR.ASM	1508	shit	; Why and what is this bullshit used for?????
+WIN31	Source or build input	build/d/WIN31/drivers/network/dec/pcsa/UTILS.ASM	400	damn	jnz ymd_notleap ; damn the solar system anyway
+WIN31	Source or build input	build/d/WIN31/drivers/network/dec/pcsa/UTILS.ASM	412	damn	add ax, bx ; account for that DAMN leap day
+WIN31	Source or build input	build/d/WIN31/drivers/network/msnet/UTILS.ASM	377	damn	jnz ymd_notleap ; damn the solar system anyway
+WIN31	Source or build input	build/d/WIN31/drivers/network/msnet/UTILS.ASM	389	damn	add ax, bx ; account for that DAMN leap day
+WIN31	Source or build input	build/d/WIN31/drivers/printers/deskjet/src/FONTBLD.C	1019	damn	/* Debug stuff: dump the whole damn thing.
+WIN31	Source or build input	build/d/WIN31/drivers/printers/deskjet/src/FONTMAN.C	498	damn	/* Debug stuff: dump the whole damn thing.
+WIN31	Source or build input	build/d/WIN31/drivers/printers/deskjet/src/FONTMAN.C	1009	screw up	"DBGerr((""bldFSumFileName(): screwed up building file name\n""));"
+WIN31	Source or build input	build/d/WIN31/drivers/printers/finstall/src/SFDOWNLD.C	1522	screw up	"DBGdl((""makeDLbatchNm(): screwed up building file name\n""));"
+WIN31	Source or build input	build/d/WIN31/drivers/printers/finstall/src/SFUTILS.C	866	damn	* another damn global).
+WIN31	Source or build input	build/d/WIN31/drivers/printers/generic/unidrv/color/PMBLDSTR.ASM	872	fuck	mov ebx, null_char_offset ;don't get fucked with invalid ebx
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/FONTBLD.C	850	damn	/* Debug stuff: dump the whole damn thing.
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/FONTMAN.C	644	damn	/* Debug stuff: dump the whole damn thing.
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/FONTMAN.C	1209	screw up	"DBGerr((""bldFSumFileName(): screwed up building file name\n""));"
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/REALIZE.C	870	screw up	* res TT printed as graphics screws up. - dtk 2/92
+WIN31	Source or build input	build/d/WIN31/drivers/printers/hppcl5a/src/TRUETYPE.C	93	screw up	* Screwed up and checked in the wrong file last time
+WIN31	Source or build input	build/d/WIN31/drivers/printers/pstt/CONTROL.C	1785	fuck	* to support it's fucked up charaterset. note, Olivetti does not
+WIN31	Source or build input	build/d/WIN31/drivers/printers/pstt/ENUM.C	244	crap	// all this extra crap is to allow FontDir larger
+WIN31	Source or build input	build/d/WIN31/drivers/printers/pstt/ENUM.C	585	crap	// all this extra crap is to allow FontDir larger
+WIN31	Source or build input	build/d/WIN31/drivers/printers/pstt/PST1ENC.C	29	damn	// doesn't work worth a damn
+WIN31	Source or build input	build/d/WIN31/drivers/printers/raster/color/ibmcolor/RESET.C	318	crap	* The driver frees up all the crap it allocated during Enable().
+WIN31	Source or build input	build/d/WIN31/drivers/printers/raster/color/PMBLDSTR.ASM	872	fuck	mov ebx, null_char_offset ;don't get fucked with invalid ebx
+WIN31	Source or build input	build/d/WIN31/drivers/printers/raster/RESET.C	315	crap	* The driver frees up all the crap it allocated during Enable().
+WIN31	Source or build input	build/d/WIN31/drivers/printers/raster/toshiba/RESET.C	303	crap	* The driver frees up all the crap it allocated during Enable().
+WIN31	Source or build input	build/d/WIN31/sdk/commdlg/FILEOPEN.C	1757	damn	* delete the damn thing. If so, warn the user that the network admin
+WIN31	Source or build input	build/d/WIN31/sdk/commdlg/PRNSETUP.C	1481	screw up	/* Only the HPPCL5A driver screws up on Paper Size */
+WIN31	Source or build input	build/d/WIN31/sdk/commdlg/PRNSETUP.C	1482	screw up	/* WinWord has shipped a special version which doesn't screw up. Versions
+WIN31	Source or build input	build/d/WIN31/sdk/commdlg/PRNSETUP.C	1576	screw up	/* Both the HPPCL5A and HPPCL drivers screw up on Paper Bins */
+WIN31	Source or build input	build/d/WIN31/sdk/commdlg/PRNSETUP.C	2519	screw up	* will screw up the return value that we get.
+WIN31	Source or build input	build/d/WIN31/sdk/msd200/AUXCOW.C	126	screw up	// -- using malloc() / free() really screws up the C-library memory manager
+WIN31	Source or build input	build/d/WIN31/sdk/msd200/MD.ASM	1149	screw up	; screw up an auxiliary device attached to it. Therefore, the auxiliary
+WIN31	Source or build input	build/d/WIN31/win386d/dosinc/CURDIR.ASM	28	screw up	curdirLen EQU Size curdir_list ; Needed for screwed up
+WIN31	Source or build input	build/d/WIN31/win386d/vmm/mmgr/MEM_VM.ASM	157	screw up	"debug_out ""Handle screw up #ecx _MMGR_Create_VM"""
+WIN31	Source or build input	build/d/WIN31/win386d/vmm/mmgr/MEM_VM.ASM	506	screw up	"debug_out ""Lock failed in _MMGR_Create_VM, lock counts and V86 map links may be screwed up"""
+WIN31	Source or build input	build/d/WIN31/win386d/vmm/SYSCTRL.ASM	1132	screw up	; Check for broken busted Quarterdeck screwed up hack-o-ramma cases.
+WIN31	Source or build input	build/d/WIN31/win386d/vmm/SYSCTRL.ASM	1278	screw up	; go on at great length about how Windows is all screwed up and it's
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/decnet/DECNET.ASM	938	screw up	; Compare with FirstV86Addr in case QEMM has screwed up TestGlobalV86Mem
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/dosmgr/DOSTRANS.ASM	105	screw up	; Should never happen. If it does it means that DOS is very screwed up.
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/dosmgr/messages/usa/DOSTRANS.ASM	105	screw up	; Should never happen. If it does it means that DOS is very screwed up.
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/dosnet/DOSNET.ASM	529	screw up	cmp [ebp.Client_BL],84h ; Screwed up IBM form of File
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/pageswap/PAGESWAP.ASM	2143	screw up	; screwed up.
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/reboot/REBOOT.ASM	427	damn	; Whatever it damn well pleases
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/v86mmgr/APIBUFF.ASM	424	damn	jz SHORT V86_FB_Disgusting_Slow_Path ; N: Damn
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/v86mmgr/MEM_SCAN.ASM	1290	screw up	; THIS CODE MAY SCREW UP! It makes some assumptions that may not be
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/v86mmgr/MEM_SCAN.ASM	1291	screw up	; correct on some machines. If it does screw up it will just exclude
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/v86mmgr/XMS.ASM	670	screw up	cmp edx,000C6h ; Special VDD screw up page?
+WIN31	Source or build input	build/d/WIN31/win386d/vxd/v86mmgr/XMS.ASM	768	screw up	cmp edx,000C7h ; Special VDD screw up page?
+WIN31	Source or build input	build/d/WIN31/win386r/dosinc/CURDIR.ASM	28	screw up	curdirLen EQU Size curdir_list ; Needed for screwed up
+WIN31	Source or build input	build/d/WIN31/win386r/vmm/mmgr/MEM_VM.ASM	157	screw up	"debug_out ""Handle screw up #ecx _MMGR_Create_VM"""
+WIN31	Source or build input	build/d/WIN31/win386r/vmm/mmgr/MEM_VM.ASM	506	screw up	"debug_out ""Lock failed in _MMGR_Create_VM, lock counts and V86 map links may be screwed up"""
+WIN31	Source or build input	build/d/WIN31/win386r/vmm/SYSCTRL.ASM	1132	screw up	; Check for broken busted Quarterdeck screwed up hack-o-ramma cases.
+WIN31	Source or build input	build/d/WIN31/win386r/vmm/SYSCTRL.ASM	1278	screw up	; go on at great length about how Windows is all screwed up and it's
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/decnet/DECNET.ASM	938	screw up	; Compare with FirstV86Addr in case QEMM has screwed up TestGlobalV86Mem
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/dosmgr/messages/usa/DOSTRANS.ASM	105	screw up	; Should never happen. If it does it means that DOS is very screwed up.
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/dosnet/DOSNET.ASM	529	screw up	cmp [ebp.Client_BL],84h ; Screwed up IBM form of File
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/pageswap/PAGESWAP.ASM	2143	screw up	; screwed up.
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/reboot/REBOOT.ASM	427	damn	; Whatever it damn well pleases
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/v86mmgr/APIBUFF.ASM	424	damn	jz SHORT V86_FB_Disgusting_Slow_Path ; N: Damn
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/v86mmgr/MEM_SCAN.ASM	1290	screw up	; THIS CODE MAY SCREW UP! It makes some assumptions that may not be
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/v86mmgr/MEM_SCAN.ASM	1291	screw up	; correct on some machines. If it does screw up it will just exclude
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/v86mmgr/XMS.ASM	670	screw up	cmp edx,000C6h ; Special VDD screw up page?
+WIN31	Source or build input	build/d/WIN31/win386r/vxd/v86mmgr/XMS.ASM	768	screw up	cmp edx,000C7h ; Special VDD screw up page?
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/PARTCHK.ASM	589	fuck	jnz ExtPartitionCheckDoneJ ; BIOS is fucking with us - give up
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/PARTCHK.ASM	599	fuck	jc ExtPartitionCheckDone ; BIOS is fucking with us - give up
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	689	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	855	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1315	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1370	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1425	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1454	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1488	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1518	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1549	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1574	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1606	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1672	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1693	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1725	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1741	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1765	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1806	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1831	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1855	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1872	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	1887	damn, bloody	?PLM = 1 ; Bloody damn CMACROS has no way to spec this on cproc, there
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SP.ASM	2413	fuck	; is not reliable under DOS versions 4.00 and 4.01. (IBM fuck-up).
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPART.C	253	damn, bloody	FlushDOS(); /* MAKE BLOODY DAMN SHURE!!!!! */
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPART.C	1841	damn, bloody	FlushDOS(); /* MAKE BLOODY DAMN SHURE!!!!! */
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPART.C	1952	damn, bloody	FlushDOS(); /* MAKE BLOODY DAMN SHURE!!!!! */
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPART.C	2015	damn, bloody	FlushDOS(); /* MAKE BLOODY DAMN SHURE!!!!! */
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPART.C	2156	damn, bloody	FlushDOS(); /* MAKE BLOODY DAMN SHURE!!!!! */
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPART.C	2201	damn, bloody	FlushDOS(); /* As Aaron would say, MAKE BLOODY DAMN SURE!!! */
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPOEM.ASM	257	hell phrase	; Tell NCACHE, etc to get the HELL OUT OF THE WAY!!!!!
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPWIN.C	172	crap	"MessageBox(GetActiveWindow(),sz,""Craig's Debugging Crap"",0);"
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPWIN.C	394	damn, bloody	FlushDOS(); /* MAKE BLOODY DAMN SHURE!!!!! */
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPWIN.C	1653	damn, bloody	FlushDOS(); /* MAKE BLOODY DAMN SHURE!!!!! */
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPWIN.C	1767	damn, bloody	FlushDOS(); /* MAKE BLOODY DAMN SHURE!!!!! */
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPWIN.C	1798	damn, bloody	FlushDOS(); /* MAKE BLOODY DAMN SHURE!!!!! */
+WIN31	Source or build input	build/d/WIN31/win386r/w386cpl/SPWIN.C	1890	damn, bloody	FlushDOS(); /* MAKE BLOODY DAMN SHURE!!!!! */
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/inc/wininc/NODEF.H	16	crap	| needs this in windows.h for window locking crap. |
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/btree/BTKEY.C	89	fuck	// *(LONG FAR *)(*pKey) = *( oh fuck it.
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/compress/COMPRESS.C	766	fuck	* fucked up way of storing words: */
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/fs/BB.C	106	fuck	"fprintf( stderr, ""Fuck! Error %d inserting record '%s'.\n"","
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/fs/FSOPEN.C	38	shit	* 08-Feb-1991 JohnSc Bug 848: FM shit can fail
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/os2layer/FID.C	35	shit	#include <errno.h> /* this shit is for chsize() */
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/os2layer/FIDR.C	36	shit	#include <errno.h> /* this shit is for chsize() */
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/os2layer/FM.C	58	shit	#include <errno.h> /* this shit is for chsize() */
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/HELPER.C	2062	screw up	| This call used to be made earlier, and it screwed up the
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/HISTORY.C	929	screw up	// Insert before deletion so list won't get as screwed up on failure.
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/HISTORY.C	944	screw up	return rcFailure; // bad news: list screwed up
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/NODEF.H	16	crap	| needs this in windows.h for window locking crap. |
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/SECNDARY.C	436	screw up	| The window caption may be a little screwed up at this time.
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winapp/WINHELP.RC	104	crap	* 23-Sep-1991 LeoN HELP31 #1093: Add version crap AGAIN.
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winlayer/DOS.ASM	360	fuck	; ; is not reliable under DOS versions 4.00 and 4.01. (IBM fuck-up).
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winlayer/FID.C	53	shit	#include <errno.h> /* this shit is for chsize() */
+WINHELP	Source or build input	build/d/_CD/winhelp/help3.1/src/winlayer/FM.C	80	shit	#include <errno.h> /* this shit is for chsize() */
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	70	fuck	**** fucking awesome
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	402	fuck	"> say ""fuck off"""
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	736	crap	"""What is this? This is total crap,"" said Ajay in his usual tactful"
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	810	shit	"""Oh, Bullshit, Volkswagen. Where are you taking me?"" said Ajay finally."
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	1610	screw up	Steve: Hmmmm.... I know! Let's go back in time and screw up their
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	2067	hell phrase	Two beeps? TWO BEEPS? What the hell does TWO BEEPS mean? What could make
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	2703	damn	so damn fast!
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	3156	shit	Steve: Oh shit. Look up there! There's the police!
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	4389	piss	- Learned how to piss off mom real good
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	4393	piss	- Pissing off mom real good
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	4610	shit	Also, people just don't take [or retain] shit from their father, ruling out
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	4733	fuck	fuck you neutral agree
+WINHELP	Prose or data	build/d/_CD/winhelp/help3.1/src/zeck/LUNCH.N	4741	fuck	fuck I don't I
+WINHELP	Source or build input	build/d/_CD/winhelp/thctools/mpw/intrface/ainc/HARDWARE.A	833	shit	; Deep Shit Rectangle info
+WINHELP	Source or build input	build/d/_CD/winhelp/thctools/suite/WINHELP.WTD	275	FUBAR or SNAFU	' Example: fubar% = FSetHelpDefault ()

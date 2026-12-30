@@ -1,0 +1,61 @@
+{
+  "areas": {
+    "CD catalog": {
+      "CD files": 2,
+      "text files": 2,
+      "matching files": 0
+    },
+    "DOS": {
+      "CD files": 241,
+      "text files": 174,
+      "matching lines": 9,
+      "matching files": 4
+    },
+    "SONIC": {
+      "CD files": 728,
+      "text files": 507,
+      "matching lines": 16,
+      "matching files": 13
+    },
+    "WIN31": {
+      "CD files": 13064,
+      "text files": 8519,
+      "matching lines": 201,
+      "matching files": 128
+    },
+    "WINHELP": {
+      "CD files": 1036,
+      "text files": 776,
+      "matching lines": 32,
+      "matching files": 19
+    }
+  },
+  "matching_lines": 258,
+  "matching_files": 164,
+  "distinct_normalized_lines": 180,
+  "distinct_normalized_source_lines": 166,
+  "lines_by_kind": {
+    "Source or build input": 244,
+    "History or listing": 1,
+    "Prose or data": 13
+  },
+  "files_by_kind": {
+    "Source or build input": 162,
+    "History or listing": 1,
+    "Prose or data": 1
+  },
+  "term_line_counts": {
+    "screw up": 71,
+    "damn": 65,
+    "shit": 40,
+    "bloody": 36,
+    "crap": 34,
+    "fuck": 31,
+    "hell phrase": 8,
+    "bitch": 2,
+    "bastard": 2,
+    "piss": 2,
+    "FUBAR or SNAFU": 1
+  },
+  "colorful_marker_lines": 285
+}
